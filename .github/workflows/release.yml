@@ -91,7 +91,7 @@ jobs:
         run: cp native/target/release/${{ matrix.lib-name }} ${{ matrix.artifact-name }}
 
       - name: Upload to release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ matrix.artifact-name }}
         env:
